@@ -6,7 +6,7 @@ function Orderdone() {
   <div>
     <div className="flex flex-col items-center justify-center text-center p-8 bg-green-50 rounded-lg shadow-md max-w-md mx-auto">
   <img
-    src="https://cdn-icons-png.flaticon.com/512/190/190411.png"
+    src="/images/orderplaced.jpg"
     alt="Order Confirmed"
     className="w-24 h-24 mb-4"
   />
